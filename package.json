@@ -1,0 +1,25 @@
+
+{
+  "name": "catalogo-veiculos",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento e geração de catálogo de veículos desenvolvido em JavaScript e Node.js.",
+  "main": "veiculos.js",
+  "scripts": {
+    "start": "node veiculos.js"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "html",
+    "crud",
+    "catalogo",
+    "veiculos",
+    "cli"
+  ],
+  "author": "Luan Hernandez",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
