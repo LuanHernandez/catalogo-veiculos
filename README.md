@@ -12,6 +12,16 @@ Sistema de gerenciamento e geração de catálogo de veículos, desenvolvido com
 
 A aplicação permite gerenciar veículos por meio de uma interface de linha de comando (CLI), armazenar informações em arquivos locais e gerar automaticamente um catálogo em HTML para visualização no navegador.
 
+## 🌐 Demonstração online
+
+[![Acessar catálogo](https://img.shields.io/badge/Acessar-Catálogo_Online-0078D4?style=for-the-badge&logo=github)](https://luanhernandez.github.io/catalogo-veiculos/veiculos.html)
+
+A demonstração permite visualizar o catálogo de veículos diretamente pelo navegador, sem necessidade de instalação.
+
+O gerenciamento dos veículos é realizado localmente através da interface de linha de comando (CLI) com Node.js.
+
+---
+
 ## ⚙️ Funcionalidades
 
 - Cadastro de veículos;
