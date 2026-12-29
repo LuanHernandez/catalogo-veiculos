@@ -74,7 +74,7 @@ A aplicação permite gerenciar veículos por meio de uma interface de linha de 
 
 ### Instalação
 
-Clone o repositório após sua publicação:
+Clone o repositório:
 
 ```bash
 git clone https://github.com/LuanHernandez/catalogo-veiculos.git
