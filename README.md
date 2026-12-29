@@ -64,6 +64,24 @@ A aplicação permite gerenciar veículos por meio de uma interface de linha de 
     ├── veiculos.txt
     └── veiculos.html
 
+---
+
+## 📸 Demonstração do sistema
+
+### Interface de linha de comando (CLI)
+
+Menu interativo para gerenciamento de veículos.
+
+![Menu do sistema](screenshots/menu-terminal.png)
+
+### Catálogo Web
+
+Página HTML gerada automaticamente a partir dos veículos cadastrados no sistema.
+
+![Catálogo de veículos](screenshots/catalogo-web.png)
+
+---
+
 ## 🚀 Como executar
 
 ### Pré-requisitos
